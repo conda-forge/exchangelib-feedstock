@@ -1,13 +1,13 @@
 {% set name = "exchangelib" %}
-{% set version = "5.6.0" %}
-{% set sha256 = "a65cffba3b4d1166347059e88b1f11eae9a9d70119c3ad9b33389d7258f6181c" %}
+{% set version = "5.6.1" %}
+{% set sha256 = "f430f6b398662e08211f1a0c0febe01d6ab59b5ec34bd035fa918adbaec28b69" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
